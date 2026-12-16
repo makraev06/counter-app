@@ -118,12 +118,3 @@ soni-counter-app/
 └── README.md
 ```
 
-## Identitas
-
-- **Nama:** M Soni Juliansyah
-- **Mata kuliah:** Mobile Development
-- **Tugas:** Soal 3 — Android Counter App
-
----
-
-Project ini dibuat untuk keperluan pembelajaran dan pemenuhan tugas Mobile Development.
